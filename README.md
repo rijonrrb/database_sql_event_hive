@@ -82,7 +82,12 @@ All 4 queries are in `queries.sql` and I tested them in PostgreSQL with the samp
 
 ## Viva Video
 
-- **Video Link:** ----
+- **Video Link:** 
+
+1. Primary keys : https://drive.google.com/file/d/1xQnGoURHtSRbETP6Qx9YM_VKO0elursU/view?usp=sharing
+2. Foreign keys : https://drive.google.com/file/d/1pgCc-CVmYbxDQxj8i8oeY4wNqI3UiVjm/view?usp=sharing
+3. Filtering : https://drive.google.com/file/d/1KaqipHkrxECnZHKbFyMRDZ2g4xl2ljzE/view?usp=sharing
+4. Joins : https://drive.google.com/file/d/1N_BOuo9w9diIUYcmQ2DFpK8NxiTnbC4T/view?usp=sharing
 
 ## Conclusion
 
